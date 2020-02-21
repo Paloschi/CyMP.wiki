@@ -1,0 +1,3 @@
+The implemented toolset resulted in the crop-yield modelling platform open source software, certified by National Institute of Industrial Property with registration number BR 51 2017 000623-7. 
+
+The purpose of the software is to provide regional yield estimations by pixels and be a framework for the model improvement. This software makes use of the vegetation index, meteorological variables, and crop information to estimate crop development, assess water needs and availability, and estimate yield. 
